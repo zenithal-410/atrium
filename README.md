@@ -8,8 +8,8 @@
 ![Dependencies](https://img.shields.io/badge/runtime_dependencies-0-2ea44f)
 ![Static output](https://img.shields.io/badge/output-static_site-2ea44f)
 
-[![Stars](https://img.shields.io/github/stars/adineo-cmd2/atrium?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd2/atrium/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/adineo-cmd2/atrium?style=flat)](https://github.com/adineo-cmd2/atrium/commits)
+[![Stars](https://img.shields.io/github/stars/zenithal-410/atrium?style=flat&logo=github&label=stars)](https://github.com/zenithal-410/atrium/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/zenithal-410/atrium?style=flat)](https://github.com/zenithal-410/atrium/commits)
 
 [The rooms](#the-ten-rooms) · [Build](#build) · [Data boundary](#data-boundary) · [Running the backends](#running-the-backends)
 
@@ -38,16 +38,16 @@ No live demo is configured for this repository: `site/` is a static tree you hos
 
 | # | Room | Repository | API | Pages |
 |---|---|---|---|---|
-| 01 | Socratic Debate Partner | [socratic-debate-partner](https://github.com/adineo-cmd2/socratic-debate-partner) | `8001` | 5 |
-| 02 | Bias Mirror | [cognitive-bias-detector](https://github.com/adineo-cmd2/cognitive-bias-detector) | `8002` | 6 |
-| 03 | ContraLens | [contradiction-finder](https://github.com/adineo-cmd2/contradiction-finder) | `8003` | 6 |
-| 04 | Unknown Engine | [unknown-research-engine](https://github.com/adineo-cmd2/unknown-research-engine) | `8004` | 6 |
-| 05 | AI Showrunner | [ai-showrunner](https://github.com/adineo-cmd2/ai-showrunner) | `8005` | 6 |
-| 06 | Counterfactual History | [counterfactual-history](https://github.com/adineo-cmd2/counterfactual-history) | `8006` | 6 |
-| 07 | Architecture Archaeologist | [architecture-archaeologist](https://github.com/adineo-cmd2/architecture-archaeologist) | `8007` | 6 |
-| 08 | Code Optimizer | [code-optimizer](https://github.com/adineo-cmd2/code-optimizer) | `8008` | 6 |
-| 09 | Policy Simulator | [policy-simulator](https://github.com/adineo-cmd2/policy-simulator) | `8009` | 6 |
-| 10 | Premortem Engine | [premortem-engine](https://github.com/adineo-cmd2/premortem-engine) | `8010` | 7 |
+| 01 | Socratic Debate Partner | [socratic-debate-partner](https://github.com/zenithal-410/socratic-debate-partner) | `8001` | 5 |
+| 02 | Bias Mirror | [cognitive-bias-detector](https://github.com/zenithal-410/cognitive-bias-detector) | `8002` | 6 |
+| 03 | ContraLens | [contradiction-finder](https://github.com/zenithal-410/contradiction-finder) | `8003` | 6 |
+| 04 | Unknown Engine | [unknown-research-engine](https://github.com/zenithal-410/unknown-research-engine) | `8004` | 6 |
+| 05 | AI Showrunner | [ai-showrunner](https://github.com/zenithal-410/ai-showrunner) | `8005` | 6 |
+| 06 | Counterfactual History | [counterfactual-history](https://github.com/zenithal-410/counterfactual-history) | `8006` | 6 |
+| 07 | Architecture Archaeologist | [architecture-archaeologist](https://github.com/zenithal-410/architecture-archaeologist) | `8007` | 6 |
+| 08 | Code Optimizer | [code-optimizer](https://github.com/zenithal-410/code-optimizer) | `8008` | 6 |
+| 09 | Policy Simulator | [policy-simulator](https://github.com/zenithal-410/policy-simulator) | `8009` | 6 |
+| 10 | Premortem Engine | [premortem-engine](https://github.com/zenithal-410/premortem-engine) | `8010` | 7 |
 
 The page counts come from each app's built `dist/` tree; the portal writes them to `site/_portal/build.json` at build time.
 
@@ -103,7 +103,7 @@ parent/
 Then:
 
 ```bash
-git clone https://github.com/adineo-cmd2/atrium.git
+git clone https://github.com/zenithal-410/atrium.git
 cd atrium
 npm run build     # build all ten frontends, then assemble site/
 npm start         # http://localhost:4400
@@ -169,6 +169,6 @@ Use `http://localhost:4400`, not `http://127.0.0.1:4400`: the CORS configuration
 
 ## Contributing
 
-The portal is intentionally thin; most changes belong in the individual room repositories. Open an issue in [atrium](https://github.com/adineo-cmd2/atrium/issues) for portal, build, or isolation-check problems.
+The portal is intentionally thin; most changes belong in the individual room repositories. Open an issue in [atrium](https://github.com/zenithal-410/atrium/issues) for portal, build, or isolation-check problems.
 
 No license file is included in this repository.
